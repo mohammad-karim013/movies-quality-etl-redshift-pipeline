@@ -2,7 +2,7 @@
 A complete serverless ETL pipeline that extracts movie dataset from S3, performs Data Quality checks using AWS Glue, filters only high-quality movies (IMDB Rating ≥ 8.5), and loads clean data into AWS Redshift. Includes SNS notifications for job status.
 
 
-# Movies Quality ETL Pipeline to Redshift
+## Movies Quality ETL Pipeline to Redshift
 
 A complete **ETL pipeline** that processes movie data, applies data quality checks, and loads only **high-quality movies** into AWS Redshift Data Warehouse.
 
